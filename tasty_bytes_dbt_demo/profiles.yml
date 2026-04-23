@@ -3,13 +3,14 @@ tasty_bytes:
   outputs:
     dev:
       type: snowflake
-      account: 'not needed'
-      user: 'not needed'
+      account: DEKQHSQ-LHB69732
+      user: AKSHANSHSINHA
       role: accountadmin
       database: tasty_bytes_dbt_db
       schema: dev
       warehouse: tasty_bytes_dbt_wh
       threads: 8
+      client_session_keep_alive: False
     prod:
       type: snowflake
       account: 'not needed'
