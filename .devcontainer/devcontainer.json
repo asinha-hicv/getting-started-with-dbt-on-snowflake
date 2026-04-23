@@ -1,0 +1,9 @@
+{
+    "name": "NGA-DBT-SF Dev Container",
+    "dockerComposeFile": [
+        "../docker-compose.yml"
+    ],
+    "service": "next-gen-analytics",
+    "workspaceFolder": "/root/nga-dbt-snowflake",
+    "shutdownAction": "stopCompose"
+}
