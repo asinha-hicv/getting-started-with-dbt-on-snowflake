@@ -1,9 +1,9 @@
 {
-    "name": "NGA-DBT-SF Dev Container",
+    "name": "tasty-bytes-dev-container",
     "dockerComposeFile": [
         "../docker-compose.yml"
     ],
-    "service": "next-gen-analytics",
-    "workspaceFolder": "/root/nga-dbt-snowflake",
+    "service": "tb-dbt-snowflake",
+    "workspaceFolder": "/root/tb-dbt-snowflake-project",
     "shutdownAction": "stopCompose"
 }

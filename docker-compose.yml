@@ -1,12 +1,12 @@
 services:
-    next-gen-analytics:
+    tb-dbt-snowflake:
         build:
             context: .
             dockerfile: Dockerfile
-        image: nga-dbt-sf
-        container_name: nga-dbt-sf-dev-container
+        image: tb-dbt-snowflake-image
+        container_name: tb-dbt-snowflake-container
         volumes:
-            - .:/root/nga-dbt-snowflake
-        working_dir: /root/nga-dbt-snowflake
+            - .:/root/tb-dbt-snowflake-project
+        working_dir: /root/tb-dbt-snowflake-project
         stdin_open: true
         tty: true

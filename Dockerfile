@@ -8,5 +8,5 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 RUN pip install snowflake-cli dbt-core dbt-snowflake
 
-RUN mkdir /root/nga-dbt-snowflake
-WORKDIR /root/nga-dbt-snowflake
+RUN mkdir /root/tb-dbt-snowflake-project
+WORKDIR /root/tb-dbt-snowflake-project
